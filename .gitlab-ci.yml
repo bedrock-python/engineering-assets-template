@@ -31,7 +31,7 @@ workflow:
 
 default:
   image:
-    name: ghcr.io/bedrock-python/touchmark:0.6.0@sha256:90d82d76dfd7136a3acfc832a0b8684366dd025e7c884ff2aabcba1e728414ec
+    name: ghcr.io/bedrock-python/touchmark:0.6.3@sha256:c24b540b995bd489437503b4bae3a3e2d8937e3c8a7a91e4b483684ecb64e003
     entrypoint: [""]
 
 variables:

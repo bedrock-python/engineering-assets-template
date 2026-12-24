@@ -43,7 +43,7 @@ steps:
       done < <(compgen -e | LC_ALL=C sort)
       status=0
       docker run "${opts[@]}" \
-        ghcr.io/bedrock-python/touchmark:0.6.0@sha256:90d82d76dfd7136a3acfc832a0b8684366dd025e7c884ff2aabcba1e728414ec \
+        ghcr.io/bedrock-python/touchmark:0.6.3@sha256:c24b540b995bd489437503b4bae3a3e2d8937e3c8a7a91e4b483684ecb64e003 \
         ${{ parameters.args }} || status=$?
       mkdir -p "$BUILD_ARTIFACTSTAGINGDIRECTORY/touchmark"
       for f in touchmark-report.md touchmark-report.json touchmark-report.jsonl touchmark-doctor.md touchmark-doctor.json; do
